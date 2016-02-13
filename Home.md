@@ -6,7 +6,7 @@ To add clocks into your webpage, simply follow these steps
 
 `<script src="clocklib_v0.1.js"/></script>`
 
-2) Initialize a **Clock** instance and use **startStop **method:
+2) Initialize a **Clock** instance and use **startStop** method:
 
 `var clock = new Clock( 50 );  // refresh rate in millis`
 `clock.startStop();`
