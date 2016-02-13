@@ -12,7 +12,7 @@ _`var clock = new Clock( 50 );  // refresh rate in millis`_
 
 _`clock.startStop();`_
 
-3) Add a canvas with class clockClass and use the customizable attributes:
+3) Add a **canvas** with class **clockClass** and use the customizable attributes:
 
 _`<canvas class="clockClass" width="300" height="100"`_
     _`data-color="#ff5"`_
