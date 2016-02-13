@@ -8,7 +8,8 @@ To add clocks into your webpage, simply follow these steps
 
 2) Initialize a **Clock** instance and use **startStop** method:
 
-`var clock = new Clock( 50 );  // refresh rate in millis`
+`var clock = new Clock( 50 );  // refresh rate in millis` 
+
 `clock.startStop();`
 
 3) Add a canvas with class clockClass and use the customizable attributes:
